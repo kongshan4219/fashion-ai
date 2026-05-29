@@ -1,0 +1,46 @@
+{
+  "new_id": "NEW001",
+  "new_image_path": "new_products/NEW001.jpg",
+  "category": "midi_dress",
+  "style": "casual",
+  "season": "spring",
+  "prompt_hint": "Knit cardigan paired with grey tulle skirt on a sunlit cafe terrace",
+  "bestsellers": [
+    {
+      "product_id": "SKU040",
+      "image_path": "SKU040.jpg",
+      "category": "midi_dress",
+      "style": "off_shoulder",
+      "color": "coral",
+      "season": "summer",
+      "sales_count": 3400,
+      "description": "Coral off-shoulder midi dress with elastic ruffle and tiered skirt",
+      "price": 27.989999771118164,
+      "score": 0.0318
+    },
+    {
+      "product_id": "SKU028",
+      "image_path": "SKU028.jpg",
+      "category": "midi_dress",
+      "style": "knit",
+      "color": "chocolate",
+      "season": "autumn",
+      "sales_count": 2400,
+      "description": "Chocolate brown knit midi dress with ribbed texture and turtleneck",
+      "price": 32.9900016784668,
+      "score": 0.0299
+    },
+    {
+      "product_id": "SKU025",
+      "image_path": "SKU025.jpg",
+      "category": "midi_dress",
+      "style": "bodycon",
+      "color": "orange",
+      "season": "summer",
+      "sales_count": 2900,
+      "description": "Orange bodycon midi dress with one-shoulder design",
+      "price": 25.989999771118164,
+      "score": 0.0164
+    }
+  ]
+}

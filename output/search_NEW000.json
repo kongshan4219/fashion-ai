@@ -1,0 +1,46 @@
+{
+  "new_id": "NEW000",
+  "new_image_path": "new_products/NEW000.JPG",
+  "category": "casual_top",
+  "style": "cottagecore",
+  "season": "spring",
+  "prompt_hint": "Handmade tweed bear brooch with embroidered flower and pearl detail",
+  "bestsellers": [
+    {
+      "product_id": "SKU026",
+      "image_path": "SKU026.jpg",
+      "category": "casual_top",
+      "style": "hoodie",
+      "color": "grey",
+      "season": "autumn",
+      "sales_count": 5600,
+      "description": "Grey oversized hoodie with drawstring hood and kangaroo pocket",
+      "price": 24.989999771118164,
+      "score": 0.0164
+    },
+    {
+      "product_id": "SKU038",
+      "image_path": "SKU038.jpg",
+      "category": "casual_top",
+      "style": "camisole",
+      "color": "black",
+      "season": "summer",
+      "sales_count": 5100,
+      "description": "Black lace trim camisole with adjustable straps and V-neck",
+      "price": 11.989999771118164,
+      "score": 0.0161
+    },
+    {
+      "product_id": "SKU018",
+      "image_path": "SKU018.jpg",
+      "category": "casual_top",
+      "style": "utility",
+      "color": "olive",
+      "season": "autumn",
+      "sales_count": 2100,
+      "description": "Olive green utility top with chest pockets and roll-up sleeves",
+      "price": 18.989999771118164,
+      "score": 0.0159
+    }
+  ]
+}
