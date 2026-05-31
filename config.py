@@ -31,6 +31,19 @@ PRODUCT_CSV = str(PROJECT_ROOT / "products.csv")
 NEW_PRODUCT_CSV = str(PROJECT_ROOT / "new_products.csv")
 OUTPUT_DIR = str(PROJECT_ROOT / "output")
 
+# ── 模板系统 ──────────────────────────────────────────────────────
+TEMPLATE_DIR = str(PROJECT_ROOT / "templates")
+
+# 品类 → 默认模板列表（"*" 为全局默认，可覆盖）
+CATEGORY_TEMPLATES = {
+    "*": ["main_white", "main_scene", "detail_banner"],
+    "bag_charm":  ["main_white", "main_scene", "sku_variants", "detail_banner"],
+    "plush_charm": ["main_white", "main_scene", "sku_variants", "detail_banner"],
+    "hair_clip":   ["main_white", "main_scene", "sku_variants", "detail_banner"],
+    "hair_bow":    ["main_white", "main_scene", "sku_variants", "detail_banner"],
+}
+
+
 # ── 生图参数（传给 Agent MCP 工具使用）───────────────────────────
 ASPECT_RATIO = "3:4"
 IMAGE_SIZE = "2K"

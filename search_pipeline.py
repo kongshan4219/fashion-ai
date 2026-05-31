@@ -115,6 +115,16 @@ def cmd_search(args):
         print(f"Searching: {nid} ({new_prod['category']}, {new_prod['style']}, {new_prod['season']})")
         print(f"{'='*60}")
 
+        # Resolve templates
+        category = new_prod['category']
+        if args.templates:
+            templates = [t.strip() for t in args.templates.split(",")]
+        else:
+            templates = config.CATEGORY_TEMPLATES.get(
+                category, config.CATEGORY_TEMPLATES["*"]
+            )
+        print(f"  Templates: {templates}")
+
         # 加载新品图
         new_img_path = os.path.join(config.NEW_PRODUCT_DIR, new_prod["image_path"])
         new_img = load_image(new_img_path)
@@ -160,6 +170,7 @@ def cmd_search(args):
             "style": new_prod["style"],
             "season": new_prod["season"],
             "prompt_hint": new_prod.get("prompt_hint", ""),
+            "templates": templates,
             "bestsellers": bestsellers,
         }
 
@@ -188,6 +199,8 @@ def main():
 
     p_search = sub.add_parser("search", help="Hybrid search for similar bestsellers → JSON")
     p_search.add_argument("--new-id", default=None, help="Specific new product ID, e.g. NEW001")
+    p_search.add_argument("--templates", default=None,
+                        help="Comma-separated template IDs (e.g. main_white,main_scene). Overrides category defaults.")
     p_search.add_argument("--all", action="store_true", help="Search all new products")
     p_search.add_argument("--top-k", type=int, default=config.TOP_K)
     p_search.add_argument("--sales-threshold", type=int, default=config.SALES_THRESHOLD)
